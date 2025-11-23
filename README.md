@@ -46,5 +46,5 @@ O dataset escolhido foi o “goodreads-bookgenres” (SZEMRAJ, 2023), que conté
 
 Este conjunto oferece um cenário rico e diversificado para o treinamento do modelo que será desenvolvido para classificar as obras literárias com base na sua descrição.
 
-## Resultados
+### Resultados
 
